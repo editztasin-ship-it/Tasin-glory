@@ -1,0 +1,8 @@
+{
+  "name": "EXL Glory",
+  "description": "Live clan telemetry, weekly glory growth chart, guild panel, and bot control center.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

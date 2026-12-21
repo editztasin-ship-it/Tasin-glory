@@ -1,0 +1,20 @@
+{
+  "name": "exl-glory-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "EXL Glory - Live Indexer, Guild Panel & Control Center (migrated from Python aiohttp to Node.js Express)",
+  "scripts": {
+    "dev": "node server.js",
+    "build": "node --check server.js",
+    "start": "node server.js",
+    "lint": "node --check server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "cookie-parser": "^1.4.7",
+    "express": "^5.1.0"
+  }
+}
